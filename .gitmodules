@@ -4,3 +4,6 @@
 [submodule "clinic-webm"]
 	path = clinic-webm
 	url = https://github.com/witchayut-arinto/clinic-web.git
+[submodule "clinic-web"]
+	path = clinic-web
+	url = https://github.com/witchayut-arinto/clinic-web.git
