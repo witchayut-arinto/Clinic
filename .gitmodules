@@ -1,0 +1,6 @@
+[submodule "clinic-api"]
+	path = clinic-api
+	url = https://github.com/witchayut-arinto/clinic-api.git
+[submodule "clinic-webm"]
+	path = clinic-webm
+	url = https://github.com/witchayut-arinto/clinic-web.git
